@@ -74,8 +74,9 @@ test:
 ``grep -r "pull_request_target" .github/workflows/``
 ``grep -r "github.head_ref" .github/workflows/``  # etc.
 
-6. ** Watch Abhishek Veeramalla's deep-dive video **
+```
+**Watch Abhishek Veeramalla's deep-dive video**
 
  [Major AI Security Attack on GitHub Actions](https://youtu.be/pUExD1VEm0U?si=t63ibgD0RWlvpAKc)]
 
-**Thanks for you time to reading this. Keep Learning & Keep Growing**
+**Thanks for you time to reading this. Keep Learning & Keep Growing!**
