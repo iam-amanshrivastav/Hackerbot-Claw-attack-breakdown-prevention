@@ -74,5 +74,6 @@ test:
 ``grep -r "pull_request_target" .github/workflows/``
 ``grep -r "github.head_ref" .github/workflows/``  # etc.
 
-**Watch Abhishek Veeramalla's deep-dive video: [``https://youtu.be/pUExD1VEm0U?si=_WE2WgasEpJQAFRb``]**
-  # Thanks for you time to reading this. Keep Learning & Keep Growing !!  
+## Watch Abhishek Veeramalla's deep-dive video:
+ ```https://youtu.be/pUExD1VEm0U?si=_WE2WgasEpJQAFRb```
+## Thanks for you time to reading this. Keep Learning & Keep Growing !!  
